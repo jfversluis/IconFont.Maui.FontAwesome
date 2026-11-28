@@ -9,7 +9,7 @@
 - ⚙️ **One-line setup**: call `builder.UseFontAwesome()` in `MauiProgram` to register all three font styles
 - 🔤 **Strongly-typed glyphs** via `FontAwesomeSolid.*`, `FontAwesomeRegular.*`, `FontAwesomeBrands.*`
 - 🧰 **Helper API**: `FontAwesome.Create()` for quick `FontImageSource` creation
-- 📱 **Supported targets**: Android, iOS, Mac Catalyst, Windows
+- 📱 **Supported targets**: Android, iOS, Mac Catalyst, Windows, and `net10.0` (for unit test projects and other .NET MAUI backends)
 
 ## 📦 Install
 
